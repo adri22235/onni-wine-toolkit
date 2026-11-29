@@ -1,5 +1,18 @@
 # onni-wine-toolkit
 
+![Status: Fixed Upstream](https://img.shields.io/badge/Upstream_Status-Fixed_in_24h_(66_installers)-brightgreen)
+![Tested On](https://img.shields.io/badge/Verified-Debian_13.8_%7C_Ubuntu_24.04_(Wine_9%2F10)-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
+
+> **UPDATE (2026-11-29) — FIXED UPSTREAM BY SE7EN SOLUTIONS (`onni`)!**
+>
+> En menos de **24 horas** desde el envío del informe técnico y el código Rust de referencia ([`render_hwnd_fallback.rs`](./upstream-rust-fix/render_hwnd_fallback.rs)), el equipo de **SE7EN Solutions** confirmó la integración oficial del enfoque de fallback **`CreateSwapChainForHwnd`** en el asistente de `onni` y la corrección de la validación de permisos del almacén para prefijos privados de Wine:
+> - **Reconstruidos los instaladores de los 66 juegos** + **62 paquetes de actualización del launcher**.
+> - **Verificados oficialmente en Debian 13.8 y Ubuntu 24.04** bajo **Wine 9 y Wine 10** (GTA V, Euro Truck Simulator 2, Black Mesa y Forza Horizon 6 instalando, actualizando y desinstalando limpiamente).
+> - **Bonus:** durante las pruebas en Debian/Wine derivadas de este reporte, el equipo también detectó y corrigió un fallo adicional en la ventana de **`Se7enPatch` (`0.2.3`)**.
+>
+> *Si descargas los instaladores nuevos directamente desde 7Launcher ya incluyen el fix oficial de serie. `onni_wine_patcher.py` sigue disponible aquí como herramienta de compatibilidad para instaladores/desinstaladores antiguos o archivados previos a la actualización del 29/11/2026.*
+
 Toolkit de compatibilidad Wine / Proton / Linux para instaladores y desinstaladores basados en el motor Rust **`onni`** (usado en los instaladores modernos de **7Launcher**, como GTA V y ETS2).
 
 Incluye:

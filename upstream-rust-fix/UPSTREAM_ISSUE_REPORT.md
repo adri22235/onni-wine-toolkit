@@ -1,5 +1,8 @@
 # Wine / Proton Compatibility Report for `onni`: `E_NOTIMPL (0x80004001)` in Wizard UI & SDDL Store Check
 
+> **Resolution (2026-11-29) — FIXED UPSTREAM!**  
+> Within 24 hours of submitting this report and [`render_hwnd_fallback.rs`](./render_hwnd_fallback.rs), the **SE7EN Solutions** team confirmed adopting the `CreateSwapChainForHwnd` fallback approach in the `onni` wizard and fixing the store permission check for private Wine prefixes. All **66 game installers** and **62 launcher update packages** were rebuilt and verified on **Debian 13.8** and **Ubuntu 24.04** under **Wine 9 & 10** (also uncovering and fixing an independent `Se7enPatch 0.2.3` window bug during Wine testing).
+
 **Target:** `onni` installer/uninstaller framework (`https://github.com/ansidium/onni`, shipped with 7Launcher installers such as `7l_gtav_setup.exe` v1.7.5.1)  
 **Environment tested:** Debian 13.8 (Trixie) x86_64, Wine 9.0 (Wow64), Mesa 25.0.7 (Intel Iris Xe TGL GT2)  
 **Author:** Adrián García Casado (`@adri22235`)
